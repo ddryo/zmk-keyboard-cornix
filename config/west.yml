@@ -20,9 +20,10 @@ manifest:
       remote: urob
       revision: main
       clone-depth: 1
+    # NOTE: main は ZMK main 向けの API（zmk_endpoint_get_selected）を使うため v0.3 ではビルド不可。
+    # v0.3 と互換な最後のコミットに固定。
     - name: zmk-rgbled-widget
       remote: hitsmaxft
-      revision: main
-      clone-depth: 1
+      revision: f1a8be56d37b88169fff6afc87fb92ad3bc53634
   self:
     path: config
