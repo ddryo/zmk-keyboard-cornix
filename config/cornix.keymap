@@ -342,10 +342,10 @@
 
         game {
             bindings = <
-&kp ESCAPE    &kp G         &kp Q         &kp W         &kp E                 &kp R                          &trans  &trans  &trans  &trans  &trans  &trans
-&kp LCTRL     &kp T         &kp A         &kp S         &kp D                 &kp F                          &trans  &trans  &trans  &trans  &trans  &trans
-&kp LEFT_ALT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4          &kp CAPSLOCK    &to 0  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans        &trans        &none         &kp X         &mt LEFT_SHIFT SPACE  &kp LEFT_SHIFT                 &trans  &trans  &trans  &trans  &trans  &trans
+&kp ESCAPE    &kp G         &kp Q         &kp W         &kp E         &kp R                          &trans  &trans  &trans  &trans  &trans  &trans
+&kp LCTRL     &kp T         &kp A         &kp S         &kp D         &kp F                          &trans  &trans  &trans  &trans  &trans  &trans
+&kp LEFT_ALT  &kp NUMBER_4  &kp NUMBER_3  &kp NUMBER_2  &kp NUMBER_1  &kp X           &to 0  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans        &trans        &none         &kp TAB       &kt SPACE     &kp LEFT_SHIFT                 &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
     };
