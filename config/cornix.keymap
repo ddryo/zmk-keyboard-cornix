@@ -315,7 +315,7 @@
             bindings = <
 &none  &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0                           &none        &kp N7        &kp N8        &kp N9        &none       &none
 &none  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5                           &kp INT_YEN  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp N0      &none
-&none  &kp Z         &kp X         &kp C         &kp V         &kp B                  &trans  &trans  &none        &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &none
+&none  &none         &none         &none         &none         &none                  &trans  &trans  &none        &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &none
 &none  &none         &none         &trans        &trans        &thumb_lt 4 BACKSPACE                  &trans       &trans        &trans        &none         &none       &none
             >;
 
@@ -345,7 +345,18 @@
 &kp ESCAPE      &kp Q         &kp W         &kp E         &kp R         &kp T                       &trans  &trans  &trans  &trans  &trans  &trans
 &kp LEFT_ALT    &kp A         &kp S         &kp D         &kp F         &kp G                       &trans  &trans  &trans  &trans  &trans  &trans
 &kp LEFT_SHIFT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp B        &to 0  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans          &trans        &kp LCTRL     &kp TAB       &kp SPACE     &lt 3 LCTRL                 &trans  &trans  &trans  &trans  &trans  &trans
+&trans          &trans        &kp LCTRL     &kp TAB       &kp SPACE     &lt 6 LCTRL                 &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        game2 {
+            display-name = "Game2";
+
+            bindings = <
+&trans  &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0                    &none        &kp N7        &kp N8        &kp N9        &none       &none
+&trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5                    &kp INT_YEN  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp N0      &none
+&trans  &kp Z         &kp X         &kp C         &kp V         &kp B         &trans  &trans    &none        &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD  &none
+&trans  &trans        &trans        &trans        &trans        &trans                          &trans       &trans        &trans        &trans        &trans      &trans
             >;
         };
     };
